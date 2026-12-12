@@ -1,39 +1,35 @@
-# ⚙️ Semana 06: Procesos, Señales, Temporizadores y Servicios
+# Comandos · Semana 6 (Procesos, Señales, Relojes y Servicios)
 
-![Semana](https://img.shields.io/badge/Semana-06-00F0FF?style=for-the-badge)
-![Procesos](https://img.shields.io/badge/Procesos-PCB%20%7C%20Estados-FF0055?style=for-the-badge)
-![Shell](https://img.shields.io/badge/Shell-Bash%20%7C%20PowerShell-00FF66?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Build-Verificado-FCEE09?style=for-the-badge)
+## Procesos y jerarquía
 
-> **El tablero de platos: estados de proceso, bloque de control (PCB), prioridades, señales, temporizadores y servicios del sistema**
+| Acción | Linux (Bash) | Windows (PowerShell) |
+| :--- | :--- | :--- |
+| Listar / contar procesos | `ps -e` | `Get-Process` |
+| Núcleos de CPU | `nproc` | `$env:NUMBER_OF_PROCESSORS` |
+| PID del shell actual | `echo $$` | `$PID` |
+| Ficha del proceso (PCB) | `cat /proc/$$/status` | `Get-Process -Id $PID` |
+| Padre y ancestros (PPID) | `pstree -p -s $$` | `Get-CimInstance Win32_Process` |
+| Procesos por dueño | `ps -eo pid,user,comm` | `Get-Process -IncludeUserName` |
 
-| | |
-|---|---|
-| **Estudiantes** | Nicolas Galán · Leonardo Vilañez |
-| **Docente** | Ing. Rubén Rumipamba, Ph.D. |
-| **Institución** | EPN · FIEEC |
-| **Paralelo** | GR1 |
-| **Fecha** | 11/12/2026 |
+## Estados, prioridad y entorno
 
----
+| Acción | Linux (Bash) | Windows (PowerShell) |
+| :--- | :--- | :--- |
+| Monitor en tiempo real | `top` | `Get-Process` |
+| Segundo plano / pausa | `Ctrl+Z`, `jobs`, `bg`, `fg` | `Start-Job`, `Stop-Job` |
+| Cambiar prioridad | `nice -n 10` / `renice` | `$p.PriorityClass = 'BelowNormal'` |
+| Variable de entorno | `export VAR=valor` | `$env:VAR = 'valor'` |
 
-## 📖 Descripción
+## Señales, relojes y servicios
 
-En esta semana se analizó el ciclo de vida y la gestión de procesos en **AlmaLinux** y **Windows**: lectura del bloque de control (**PCB**), provocación de estados (`S`, `R`, `T`, `Z`) y huérfanos, prioridades (`nice` / `BasePriority`), herencia por copia de variables de entorno, manejo de señales (`trap` / `finally`), temporizadores (`timeout`, `systemd` timers, `cron`, Programador de tareas) y supervisión de demonios y servicios (`systemd` / `services.exe`).
-
-## 📂 Contenido de la carpeta
-
-| Archivo | Tipo | Descripción |
-|---|---|---|
-| `ayuda_memoria.md` | Markdown | Guía rápida comparativa de comandos en **PowerShell** (Windows) y **Bash** (Linux) para procesos, estados, prioridades, señales, relojes y servicios. |
-| `radiografia_procesos.ps1` | PowerShell | Script de 7 funciones que audita procesos, hilos, consumo, huérfanos, procesos que no responden, servicios fallidos y tareas programadas sin administrador (`exit 0` / `exit 1`). |
-| `radiografia_procesos.sh` | Bash | Script de 7 funciones que audita el tablero de procesos (`ps`), dueños, top 5 CPU/MEM, zombis con su padre, servicios (`systemctl`) y agenda (`timers`/`crontab`) sin `sudo` (`exit 0` / `exit 1`). |
-| `radiografia_DESKTOP-FIEECEC_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **Windows**. |
-| `radiografia_almalinux-vm_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **AlmaLinux**. |
-
-## 🚀 Cómo ejecutar
-
-**Windows (PowerShell):**
-```powershell
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-.\radiografia_procesos.ps1
+| Acción | Linux (Bash) | Windows (PowerShell) |
+| :--- | :--- | :--- |
+| Listar señales | `kill -l` | — |
+| Cierre ordenado | `kill <PID>` (`TERM`) | `$p.CloseMainWindow()` |
+| Cierre forzado | `kill -9 <PID>` (`KILL`) | `Stop-Process -Id <PID>` |
+| Atrapar `Ctrl+C` | `trap 'cmd' INT TERM` | `try { ... } finally { ... }` |
+| Límite de tiempo | `timeout 3 <cmd>` | `Wait-Job $j -Timeout 3` |
+| Programar tarea | `systemd-run --user --on-active=60` | `Register-ScheduledTask` |
+| Ver agenda | `systemctl list-timers` / `crontab -l` | `Get-ScheduledTask` |
+| Estado de servicios | `systemctl status` / `systemctl --failed` | `Get-Service` / `Get-CimInstance Win32_Service` |
+```[cite: 1, 2]
