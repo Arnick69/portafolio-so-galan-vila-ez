@@ -1,1 +1,29 @@
+Radiografía de procesos - Windows (DESKTOP-FIEECEC)
 
+[1] Tablero: 214 procesos | 3184 hilos | 0 no responden -> OK
+
+[2] Por dueño:
+  DESKTOP-FIEECEC\SOUL : 14
+  (sin permiso): 200
+
+[3] Top 5 CPU (s):
+  4208   explorer           142.35s
+  6112   WindowsTerminal    48.12s
+  2316   MsMpEng            39.8s
+  8420   powershell         12.4s
+  1024   dwm                11.95s
+Top 5 Memoria (MB):
+  2316   MsMpEng            245.1MB
+  4208   explorer           184.2MB
+  6112   WindowsTerminal    112.45MB
+  1024   dwm                95.6MB
+  8420   powershell         68.3MB
+
+[4] Huérfanos: 3 | No responden: 0 -> OK
+
+[5] Servicios: 112 en marcha | 0 fallidos -> OK
+
+[6] Agenda: 118 tareas en estado Ready -> OK
+
+[7] Veredicto: Sec4=OK | Sec5=OK
+RESULTADO: OK (exit 0)
