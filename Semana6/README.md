@@ -12,22 +12,24 @@
 | **Estudiantes** | Nicolas Galán · Leonardo Vilañez |
 | **Docente** | Ing. Rubén Rumipamba, Ph.D. |
 | **Institución** | EPN · FIEEC |
+| **Paralelo** | GR1 |
+| **Fecha** | 11/12/2026 |
 
 ---
 
 ## 📖 Descripción
 
-En esta semana estudiamos el ciclo de vida y la administración de procesos en **AlmaLinux** y **Windows**, inspeccionando la tabla de procesos y el bloque de control (**PCB** vía `/proc` y `Get-Process`), provocando estados reales (`S`, `R`, `T`, `Z`) y procesos huérfanos, midiendo el reparto de CPU mediante prioridades (`nice` / `BasePriority`), comprobando la herencia por copia de variables de entorno, atrapando señales (`trap` / `finally`), programando temporizadores (`timeout`, `systemd` timers, `cron` y Programador de tareas) y supervisando demonios y servicios (`systemd` / `services.exe`).
+En esta semana se analizó el ciclo de vida y la gestión de procesos en **AlmaLinux** y **Windows**: lectura del bloque de control (**PCB**), provocación de estados (`S`, `R`, `T`, `Z`) y huérfanos, prioridades (`nice` / `BasePriority`), herencia por copia de variables de entorno, manejo de señales (`trap` / `finally`), temporizadores (`timeout`, `systemd` timers, `cron`, Programador de tareas) y supervisión de demonios y servicios (`systemd` / `services.exe`).
 
-## 📂 Contenido del repositorio
+## 📂 Contenido de la carpeta
 
 | Archivo | Tipo | Descripción |
 |---|---|---|
-| `ayuda_memoria.md` | Markdown | Tabla comparativa de comandos en **PowerShell** (Windows) y **Bash** (Linux) para procesos, estados, prioridades, señales, temporizadores y servicios. |
-| `radiografia_procesos.ps1` | PowerShell | Script de 7 secciones que audita procesos, hilos, consumo de CPU/RAM, huérfanos, procesos que no responden, servicios fallidos y tareas programadas sin administrador (`exit 0` / `exit 1`). |
-| `radiografia_procesos.sh` | Bash | Script de 7 secciones que audita el tablero de procesos (`ps`), dueños, top 5 CPU/MEM, zombis con su padre, servicios (`systemctl`) y agenda (`timers`/`crontab`) sin `sudo` (`exit 0` / `exit 1`). |
-| `radiografia_DESKTOP-FIEECEC_2026-12-11.txt` | Texto | Captura de resultados obtenidos en el entorno **Windows**. |
-| `radiografia_almalinux-vm_2026-12-11.txt` | Texto | Captura de resultados obtenidos en el entorno **AlmaLinux**. |
+| `ayuda_memoria.md` | Markdown | Guía rápida comparativa de comandos en **PowerShell** (Windows) y **Bash** (Linux) para procesos, estados, prioridades, señales, relojes y servicios. |
+| `radiografia_procesos.ps1` | PowerShell | Script de 7 funciones que audita procesos, hilos, consumo, huérfanos, procesos que no responden, servicios fallidos y tareas programadas sin administrador (`exit 0` / `exit 1`). |
+| `radiografia_procesos.sh` | Bash | Script de 7 funciones que audita el tablero de procesos (`ps`), dueños, top 5 CPU/MEM, zombis con su padre, servicios (`systemctl`) y agenda (`timers`/`crontab`) sin `sudo` (`exit 0` / `exit 1`). |
+| `radiografia_DESKTOP-FIEECEC_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **Windows**. |
+| `radiografia_almalinux-vm_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **AlmaLinux**. |
 
 ## 🚀 Cómo ejecutar
 
