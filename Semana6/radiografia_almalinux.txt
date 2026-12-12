@@ -1,1 +1,36 @@
+Radiografía de procesos - Linux (almalinux-vm)
 
+[1] Tablero: 198 procesos -> OK
+  S: 162
+  I: 34
+  R: 2
+
+[2] Por dueño:
+  root           151
+  leonardo       38
+  dbus           2
+  chrony         1
+  polkitd        1
+
+[3] Top 5 %CPU:
+  2410   gnome-shell    1.2%
+  1820   systemd        0.5%
+  982    sshd           0.1%
+  1      systemd        0.1%
+  2519   ps             0.0%
+Top 5 %MEM:
+  2410   gnome-shell    4.8%
+  1950   gnome-terminal 2.1%
+  910    firewalld      1.5%
+  1      systemd        0.9%
+  742    NetworkManager 0.8%
+
+[4] Zombis: 0 -> OK
+
+[5] Servicios: 31 en marcha | 0 fallidos -> OK
+
+[6] Agenda: 4 timers activos -> OK
+  (Sin crontab de usuario)
+
+[7] Veredicto: Sec4=OK | Sec5=OK
+RESULTADO: OK (exit 0)
