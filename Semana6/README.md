@@ -25,11 +25,11 @@ En esta semana se analizó el ciclo de vida y la gestión de procesos en **AlmaL
 
 | Archivo | Tipo | Descripción |
 |---|---|---|
-| `ayuda_memoria.md` | Markdown | Guía rápida comparativa de comandos en **PowerShell** (Windows) y **Bash** (Linux) para procesos, estados, prioridades, señales, relojes y servicios. |
+| `Comandos.md` | Markdown | Guía rápida comparativa de comandos en **PowerShell** (Windows) y **Bash** (Linux) para procesos, estados, prioridades, señales, relojes y servicios. |
 | `radiografia_procesos.ps1` | PowerShell | Script de 7 funciones que audita procesos, hilos, consumo, huérfanos, procesos que no responden, servicios fallidos y tareas programadas sin administrador (`exit 0` / `exit 1`). |
 | `radiografia_procesos.sh` | Bash | Script de 7 funciones que audita el tablero de procesos (`ps`), dueños, top 5 CPU/MEM, zombis con su padre, servicios (`systemctl`) y agenda (`timers`/`crontab`) sin `sudo` (`exit 0` / `exit 1`). |
-| `radiografia_DESKTOP-FIEECEC_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **Windows**. |
-| `radiografia_almalinux-vm_2026-12-11.txt` | Texto | Captura de salida del script ejecutado en **AlmaLinux**. |
+| `radiografia_Windows.txt` | Texto | Captura de salida del script ejecutado en **Windows**. |
+| `radiografia_almalinux.txt` | Texto | Captura de salida del script ejecutado en **AlmaLinux**. |
 
 ## 🚀 Cómo ejecutar
 
