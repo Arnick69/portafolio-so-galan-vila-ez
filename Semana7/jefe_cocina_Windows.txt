@@ -1,1 +1,90 @@
+Informe del jefe de cocina · DESKTOP-GE22DU9 · 2026-12-18 22:39
 
+=== 1 · Cores y SMT (procesadores lógicos) ===
+Cores físicos:         10
+Procesadores lógicos: 16
+SMT (Hyper-Threading): sí (1.6 hilos de hardware por core)
+→ Sección 1: OK
+
+=== 2 · Cola de listos frente a procesadores lógicos (umbral: 2 por procesador) ===
+Cola de listos (ProcessorQueueLength): 0
+Cola por procesador lógico:            0,00 (límite: 32 hilos en cola)
+Uso total de CPU (%):                  7
+Cambios de contexto por segundo:       29297
+→ Sección 2: OK
+
+=== 3 · Los 5 procesos con más hilos ===
+   Id Name        Threads
+   -- ----        -------
+    4 System          426
+10812 explorer        147
+17944 WsaClient       139
+ 4436 lghub_agent     122
+10528 wallpaper64      94
+Total: 243 procesos y 4460 hilos
+→ Sección 3: OK
+
+=== 4 · Los 5 procesos con más cambios de contexto por segundo ===
+   Id Name        CambiosPorSeg
+   -- ----        -------------
+10812 explorer             8169
+19216 vmmemWSA             3166
+    4 System               3128
+17944 WsaClient            2596
+19632 Riot Client          1637
+→ Sección 4: OK
+
+=== 5 · Procesos con prioridad base distinta de Normal (8) ===
+   Id Name                BasePriority
+   -- ----                ------------
+ 1948 dwm                           13
+ 7560 NgcIso                        13
+ 6264 ctfmon                        13
+ 1288 csrss                         13
+ 1404 csrss                         13
+ 1492 winlogon                      13
+ 1396 wininit                       13
+ 6736 WUDFHost                      13
+  924 smss                          11
+10576 DataExchangeHost              10
+ 6360 FanControl                    10
+ 2420 msedgewebview2                10
+18664 Riot Client                   10
+ 7584 steamwebhelper                10
+16084 brave                         10
+ 2480 svchost                       10
+ 1516 services                       9
+ 1568 lsass                          9
+17104 conhost                        6
+17268 WSACrashUploader               6
+14052 BraveCrashHandler              6
+16504 BraveCrashHandler64            6
+ 8692 brave                          4
+18276 steamwebhelper                 4
+11040 brave                          4
+ 8700 brave                          4
+ 5792 brave                          4
+ 2240 brave                          4
+  932 brave                          4
+ 3916 brave                          4
+ 2552 brave                          4
+17868 brave                          4
+17748 brave                          4
+19524 brave                          4
+17904 brave                          4
+17464 brave                          4
+12032 brave                          4
+11636 brave                          4
+17316 brave                          4
+16480 brave                          4
+Más urgentes (> 8): 18 | Sin apuro (< 8): 22 | Total distintos: 40
+→ Sección 5: OK
+
+=== 6 · Veredicto ===
+  Sección 1: OK
+  Sección 2: OK
+  Sección 3: OK
+  Sección 4: OK
+  Sección 5: OK
+Veredicto final: OK · código de salida: 0
+```[cite: 21]
