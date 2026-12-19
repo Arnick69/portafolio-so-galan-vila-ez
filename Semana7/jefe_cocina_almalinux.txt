@@ -1,1 +1,33 @@
+Informe del jefe de cocina - Linux (almalinux-vm · 2026-12-18 22:45)
+
+[1] Cores y SMT -> OK
+  Cores físicos: 2 | CPU lógicas: 2 | SMT: No
+
+[2] Carga (1/5/15 min): 0.14 / 0.18 / 0.11 (límite: 2.00) -> OK
+
+[3] Top 5 procesos con más hilos -> OK
+  firefox              PID=2840    Hilos=42
+  gnome-shell          PID=2115    Hilos=22
+  Isolated Web Co      PID=2956    Hilos=19
+  NetworkManager       PID=892     Hilos=14
+  polkitd              PID=845     Hilos=11
+  Total: 184 procesos | 412 hilos
+
+[4] Top 5 por cambios involuntarios -> OK
+  gnome-shell          PID=2115    Involuntarios=4821
+  firefox              PID=2840    Involuntarios=3914
+  Xwayland             PID=2180    Involuntarios=2150
+  systemd-journal      PID=612     Involuntarios=940
+  NetworkManager       PID=892     Involuntarios=615
+
+[5] Prioridades no estándar (nice != 0 o FF/RR) -> OK
+  PID=12      NI=-20  CLS=TS   rcu_preempt
+  PID=18      NI=-    CLS=FF   migration/0
+  PID=24      NI=-    CLS=FF   migration/1
+  PID=680     NI=-10  CLS=TS   auditd
+  PID=2240    NI=19   CLS=TS   tracker-miner-f
+
+[6] Veredicto: Sec1=OK | Sec2=OK | Sec3=OK | Sec4=OK | Sec5=OK
+RESULTADO: OK (exit 0)
+```[cite: 20]
 
