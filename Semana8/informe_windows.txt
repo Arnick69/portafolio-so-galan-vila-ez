@@ -1,1 +1,30 @@
+LANZADOR DE TAREAS · WINDOWS (DESKTOP-FIEECEC · 2026-12-25 00:09:42)
+Archivo: .\semana08\tareas_windows.txt | PID del lanzador: 14820
 
+=== 1 · LISTA DE TAREAS ===
+Tareas leídas: 5
+
+=== 2 · LANZAMIENTO ===
+[1] PID 18412  PPID 14820  Start-Sleep -Seconds 1; Write-Output "Tarea 1 completada"
+[2] PID 18448  PPID 14820  Start-Sleep -Seconds 2; $PSVersionTable.PSVersion.ToString()
+[3] PID 18496  PPID 14820  Start-Sleep -Seconds 3; $env:NUMBER_OF_PROCESSORS
+[4] PID 18524  PPID 14820  Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+[5] PID 18560  PPID 14820  Get-Item C:\carpeta_inexistente -ErrorAction SilentlyContinue; if (-not $?) { exit 2 }
+
+=== 3 · ESPERA ===
+Terminó [4] PID 18524  · código 0   · duración 0.34s
+Terminó [5] PID 18560  · código 2   · duración 0.37s
+Terminó [1] PID 18412  · código 0   · duración 1.36s
+Terminó [2] PID 18448  · código 0   · duración 2.35s
+Terminó [3] PID 18496  · código 0   · duración 3.38s
+
+=== 4 · RESUMEN Y VEREDICTO ===
+N   | PID     | CÓDIGO | DURACIÓN   | TAREA
+----+---------+--------+------------+------------------------------------------
+1   | 18412   | 0      | 1.36s      | Start-Sleep -Seconds 1; Write-Output "Tarea 1 completada"
+2   | 18448   | 0      | 2.35s      | Start-Sleep -Seconds 2; $PSVersionTable.PSVersion.ToString()
+3   | 18496   | 0      | 3.38s      | Start-Sleep -Seconds 3; $env:NUMBER_OF_PROCESSORS
+4   | 18524   | 0      | 0.34s      | Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+5   | 18560   | 2      | 0.37s      | Get-Item C:\carpeta_inexistente -ErrorAction SilentlyContinue; if (-not $?) { exit 2 }
+
+VEREDICTO: FALLO (1 de 5 tareas fallaron) -> exit 1
