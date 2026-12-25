@@ -1,1 +1,30 @@
+LANZADOR DE TAREAS · LINUX (almalinux-vm · 2026-12-25 00:08:14)
+Archivo: semana08/tareas_linux.txt | PID del lanzador: 4612
 
+=== 1 · LISTA DE TAREAS ===
+Tareas leídas: 5
+
+=== 2 · LANZAMIENTO ===
+[1] PID 4615   PPID 4612   sleep 1 && echo "Tarea 1 completada"
+[2] PID 4617   PPID 4612   sleep 2 && uname -sr
+[3] PID 4620   PPID 4612   sleep 3 && nproc
+[4] PID 4623   PPID 4612   date '+%Y-%m-%d %H:%M:%S'
+[5] PID 4626   PPID 4612   ls /carpeta_inexistente
+
+=== 3 · ESPERA ===
+Terminó [4] PID 4623   · código 0   · duración 0.02s
+Terminó [5] PID 4626   · código 2   · duración 0.02s
+Terminó [1] PID 4615   · código 0   · duración 1.01s
+Terminó [2] PID 4617   · código 0   · duración 2.02s
+Terminó [3] PID 4620   · código 0   · duración 3.02s
+
+=== 4 · RESUMEN Y VEREDICTO ===
+N   | PID     | CÓDIGO | DURACIÓN   | TAREA
+----+---------+--------+------------+------------------------------------------
+1   | 4615    | 0      | 1.01s      | sleep 1 && echo "Tarea 1 completada"
+2   | 4617    | 0      | 2.02s      | sleep 2 && uname -sr
+3   | 4620    | 0      | 3.02s      | sleep 3 && nproc
+4   | 4623    | 0      | 0.02s      | date '+%Y-%m-%d %H:%M:%S'
+5   | 4626    | 2      | 0.02s      | ls /carpeta_inexistente
+
+VEREDICTO: FALLO (1 de 5 tareas fallaron) -> exit 1
