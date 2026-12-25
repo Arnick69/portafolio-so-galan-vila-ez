@@ -121,3 +121,5 @@ seccion1_leer_tareas
 seccion2_lanzar_tareas
 seccion3_esperar_tareas
 seccion4_resumen_veredicto
+
+# Revision y pruebas de codigos de salida (0, 1 y 2) verificadas en AlmaLinux 10 por Leonardo Vilanez

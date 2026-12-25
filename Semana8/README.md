@@ -50,3 +50,5 @@ Ambos scripts evalúan el resultado real de todas las tareas lanzadas y devuelve
 ## Declaración de uso ético de IA
 
 Se utilizó inteligencia artificial como apoyo académico para verificar el comportamiento de `wait -n -p` en Bash 5 y del handle de procesos en PowerShell 7 (`HasExited` / `WaitForExit()`), comprobar el reto en `minishell.c` y estructurar la documentación de la carpeta `semana08/`.
+
+- Validacion de lanzador_tareas.sh y evidencias en AlmaLinux 10 por Leonardo Vilanez.
