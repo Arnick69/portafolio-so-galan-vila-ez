@@ -1,1 +1,8 @@
+# Lista de tareas · Semana 8 (Linux / AlmaLinux)
+# Las líneas vacías y comentarios que empiezan con # se descartan
+
+sleep 1 && echo "Tarea 1 completada"
+sleep 2 && uname -sr
+sleep 3 && nproc
+date '+%Y-%m-%d %H:%M:%S'
 
